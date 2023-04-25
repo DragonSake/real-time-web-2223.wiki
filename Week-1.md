@@ -61,3 +61,21 @@ socket.on('message', message => {
   messages.scrollTop = messages.scrollHeight
 })
 ```
+
+***
+
+### Concepten
+
+*
+
+*
+
+*
+
+***
+
+### API
+
+https://developer.riotgames.com/docs/lol
+
+http://ddragon.leagueoflegends.com/cdn/13.7.1/data/en_US/champion.json
