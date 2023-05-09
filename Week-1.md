@@ -1,6 +1,6 @@
 # Maandag 17 april 2023
 
-### Server side
+### Server side chat messages
 
 ```JS
 import express from "express";
@@ -41,7 +41,7 @@ http.listen(port, () => {
 
 ***
 
-### Client side
+### Client side chat messages
 
 ```JS
 let socket = io()
@@ -66,15 +66,21 @@ socket.on('message', message => {
 
 ### Concepten
 
-*
+* My own Skibbl
 
-*
+* Guess the League of Legends champion by blurred splash art
 
-*
+* Guess the League of Legends champion by vague tags
+
+Someone else in my class was making a Skribbl too so I dropped this idea.
+
+Then I wanted to go for the blurred splash art idea, but I couldn't find an API with the splash art.
+
+So I went for the third idea.
 
 ***
 
-### API
+### API's
 
 https://developer.riotgames.com/docs/lol
 
