@@ -1,4 +1,4 @@
-# Maandag 17 april 2023
+# Monday 17 April 2023
 
 ### Server side chat messages
 
