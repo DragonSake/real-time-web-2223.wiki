@@ -85,3 +85,11 @@ So I went for the third idea.
 https://developer.riotgames.com/docs/lol
 
 http://ddragon.leagueoflegends.com/cdn/13.7.1/data/en_US/champion.json
+
+***
+
+### Bronnen
+
+https://github.com/ju5tu5/barebonechat/blob/main/server.js
+
+https://github.com/ju5tu5/barebonechat/blob/main/public/script.js
