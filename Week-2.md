@@ -1,6 +1,35 @@
 # Monday 24 April 2023
 
-### API fetch en tekstkleur
+### Tekstkleur
+
+```JS
+function addMessage(message) {
+    const li = document.createElement("li"); // Maakt een list item
+      
+    // Zet username en message in twee verschillende spans
+    const user = document.createElement("span");
+    const msg = document.createElement("span");
+    msg.classList.add("message");
+    user.classList.add("username");
+    user.innerHTML = getUsernameFromMessage(message);
+    msg.innerHTML = ": " + message.substring(message.indexOf(": ") + 1);  
+    li.appendChild(user); // Append incoming message to the list item
+    li.appendChild(msg); // Append message to the list item
+  
+    if (username == user.innerHTML) {
+      li.classList.add("my-message");
+    }else{
+      li.classList.add("other-message");
+    }
+  
+    messages.appendChild(li);
+    window.scrollTo(0, document.body.scrollHeight);
+  }
+```
+
+***
+
+### API fetch
 
 ```JS
 async function fetchData() {
