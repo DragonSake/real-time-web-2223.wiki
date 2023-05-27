@@ -56,6 +56,16 @@ async function fetchData() {
 
 ***
 
+### Username
+
+![image](https://github.com/DragonSake/real-time-web-2223/assets/40611000/c2e48c2b-0b24-4fdd-b3d0-26440d010e63)
+
+```JS
+const username = prompt("Please enter your Summoner name: ", "") || "Anonymous";
+```
+
+***
+
 ### History
 
 Server side
