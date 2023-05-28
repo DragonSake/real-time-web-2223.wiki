@@ -41,6 +41,17 @@ socket.on("history", function (history) {
 });
 ```
 
+***
+
+### API data model
+
+![Datamodel](https://github.com/DragonSake/real-time-web-2223/assets/40611000/543a637e-033c-4598-ba93-a3e851fd302e)
+
+***
+
+### Data flow diagram
+
+***
 
 ## Bronnen
 
