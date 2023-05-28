@@ -51,6 +51,8 @@ socket.on("history", function (history) {
 
 ### Data flow diagram
 
+![Data flow diagram](https://github.com/DragonSake/real-time-web-2223/assets/40611000/5228fc5f-d28a-42b9-9570-b559404c35cf)
+
 ***
 
 ## Bronnen
